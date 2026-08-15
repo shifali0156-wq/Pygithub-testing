@@ -1,4 +1,4 @@
-Welcome to the test project! This tool helps you recieve notifications
+Welcome to the test project! This tool helps you receive notifications
 from various sources and process them efficiently.
 
 ## Installation
